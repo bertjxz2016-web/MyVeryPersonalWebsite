@@ -1,0 +1,14 @@
+# Local dependencies and preview files
+/node_modules/
+/.pnpm-store/
+/.vite/
+/.next/
+/.vinext/
+/.wrangler/
+/outputs/
+/work/
+
+# Local system files
+.DS_Store
+Thumbs.db
+*.log
