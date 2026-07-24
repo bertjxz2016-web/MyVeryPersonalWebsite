@@ -282,8 +282,11 @@ main {
 
 .hero-art {
   position: relative;
+  width: 100%;
+  max-width: 680px;
   margin: 0;
   align-self: center;
+  justify-self: end;
   border: 1px solid var(--ink);
   background: var(--paper-light);
   box-shadow: 12px 12px 0 var(--blue);
@@ -302,9 +305,10 @@ main {
 }
 
 .hero-art img {
+  display: block;
   width: 100%;
-  aspect-ratio: 3 / 2;
-  object-fit: cover;
+  height: auto;
+  object-fit: contain;
 }
 
 .hero-art figcaption {
@@ -414,11 +418,36 @@ main {
 
 .project-visual {
   position: relative;
-  min-height: 310px;
+  min-height: 0;
+  margin: 0;
   overflow: hidden;
   border: 1px solid var(--ink);
   background: var(--ink);
   color: white;
+}
+
+.project-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
+  background: var(--ink);
+}
+
+.project-visual figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.72rem 0.85rem;
+  border-top: 1px solid var(--ink);
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 0.64rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
 }
 
 .visual-label {
@@ -915,8 +944,9 @@ main {
   }
 
   .hero-art {
-    width: min(100%, 760px);
+    width: min(100%, 640px);
     margin-top: 3rem;
+    justify-self: start;
   }
 
   .project {
@@ -925,7 +955,7 @@ main {
   }
 
   .project-visual {
-    min-height: 280px;
+    min-height: 0;
   }
 
   .about {
@@ -994,7 +1024,11 @@ main {
   }
 
   .project-visual {
-    min-height: min(78vw, 340px);
+    min-height: 0;
+  }
+
+  .project-visual figcaption {
+    display: grid;
   }
 
   .about {
