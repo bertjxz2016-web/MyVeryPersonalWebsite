@@ -894,6 +894,66 @@ main {
   font-size: 1.1rem;
 }
 
+.contact-info {
+  display: grid;
+  margin: 0 0 1.8rem;
+  border-top: 1px solid rgb(255 255 255 / 55%);
+  font-style: normal;
+}
+
+.contact-info div {
+  display: grid;
+  grid-template-columns: 5rem minmax(0, 1fr);
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid rgb(255 255 255 / 55%);
+}
+
+.contact-info span {
+  color: var(--tennis);
+  font-family: var(--mono);
+  font-size: 0.67rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.contact-info strong,
+.contact-info a {
+  color: white;
+  font-size: 1.05rem;
+  font-weight: 750;
+  overflow-wrap: anywhere;
+}
+
+.contact-info a:hover {
+  color: var(--tennis);
+}
+
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.2rem 1.5rem;
+}
+
+.contact-text-link {
+  padding-bottom: 0.2rem;
+  border-bottom: 1px solid white;
+  color: white;
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.contact-text-link:hover {
+  color: var(--tennis);
+  border-bottom-color: var(--tennis);
+}
+
 .button-light {
   border-color: white;
   background: white;
@@ -1065,6 +1125,19 @@ main {
 
   .button {
     width: 100%;
+  }
+
+  .contact-info div {
+    grid-template-columns: 1fr;
+    gap: 0.35rem;
+  }
+
+  .contact-actions {
+    display: grid;
+  }
+
+  .contact-text-link {
+    justify-self: start;
   }
 
   .hero-art::before {
