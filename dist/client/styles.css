@@ -737,6 +737,49 @@ main {
   color: var(--blue);
 }
 
+.about-portrait {
+  position: relative;
+  width: min(100%, 30rem);
+  margin: clamp(2.5rem, 5vw, 4.5rem) 0 0;
+  border: 1px solid var(--ink);
+  background: var(--paper-light);
+  box-shadow: 12px 12px 0 var(--blue);
+}
+
+.about-portrait::before {
+  position: absolute;
+  top: -0.75rem;
+  right: 1.2rem;
+  z-index: 1;
+  width: 5.2rem;
+  height: 1.4rem;
+  border: 1px solid var(--ink);
+  background: var(--tennis);
+  content: "";
+  transform: rotate(3deg);
+}
+
+.about-portrait img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center center;
+}
+
+.about-portrait figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 0.85rem;
+  border-top: 1px solid var(--ink);
+  font-family: var(--mono);
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
 .about-copy p {
   margin: 0;
   color: #414b5e;
@@ -1060,6 +1103,14 @@ main {
     display: grid;
   }
 
+  .about-portrait {
+    box-shadow: 7px 7px 0 var(--blue);
+  }
+
+  .about-portrait figcaption {
+    display: grid;
+  }
+
   .hero-facts {
     grid-template-columns: 1fr;
   }
@@ -1141,6 +1192,10 @@ main {
   }
 
   .hero-art::before {
+    width: 4rem;
+  }
+
+  .about-portrait::before {
     width: 4rem;
   }
 
