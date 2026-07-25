@@ -762,9 +762,8 @@ main {
 .about-portrait img {
   display: block;
   width: 100%;
-  aspect-ratio: 1;
-  object-fit: cover;
-  object-position: center center;
+  height: auto;
+  object-fit: contain;
 }
 
 .about-portrait figcaption {
@@ -1104,6 +1103,9 @@ main {
   }
 
   .about-portrait {
+    width: calc(100% - 7px);
+    max-width: 28rem;
+    margin-top: 2rem;
     box-shadow: 7px 7px 0 var(--blue);
   }
 
@@ -1144,6 +1146,7 @@ main {
 
   .about {
     grid-template-columns: 1fr;
+    gap: 2.5rem;
   }
 
   .interest-grid {
@@ -1196,6 +1199,7 @@ main {
   }
 
   .about-portrait::before {
+    right: 0.7rem;
     width: 4rem;
   }
 
